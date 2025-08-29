@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stopwatch ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <main class="page">
+        <header class="top">
+            <a href="../index.html" class="back">← Back</a>
+            <h1 class="title">Stopwatch ✨</h1>
+        </header>
+
+        <section class="timer-card">
+            <div class="display" aria-live="polite" aria-atomic="true">
+                <span class="hours">00</span>
+                <span class="sep">:</span>
+                <span class="minutes">00</span>
+                <span class="sep">:</span>
+                <span class="seconds">00</span>
+                <span class="ms">.000</span>
+            </div>
+            <div class="controls">
+                <button id="startPauseBtn" class="btn primary">Start</button>
+                <button id="lapBtn" class="btn" disabled>Lap</button>
+                <button id="resetBtn" class="btn ghost" disabled>Reset</button>
+            </div>
+        </section>
+
+        <section class="laps-card">
+            <div class="laps-head">
+                <h2>Laps</h2>
+                <button id="clearLapsBtn" class="btn tiny ghost" disabled>Clear</button>
+            </div>
+            <ol id="laps" class="laps" aria-live="polite"></ol>
+        </section>
+    </main>
+</body>
+</html>
+
+
